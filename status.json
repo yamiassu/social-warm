@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-27T12:57:42.028Z",
-  "run": "https://github.com/yamiassu/social-warm/actions/runs/52111501694",
+  "updated": "2026-12-29T14:50:00.923Z",
+  "run": "https://github.com/yamiassu/social-warm/actions/runs/52544758228",
   "sites": {
     "reddit": {
       "status": "blocked",
-      "when": "2026-12-27T12:54:17.468Z"
+      "when": "2026-12-29T14:46:43.874Z"
     },
     "youtube": {
       "status": "passed",
-      "when": "2026-12-27T12:54:07.264Z"
+      "when": "2026-12-29T14:46:49.376Z"
     },
     "x": {
       "status": "skipped",
-      "when": "2026-12-27T12:53:54Z"
+      "when": "2026-12-29T14:46:38Z"
     },
     "linkedin": {
       "status": "skipped",
-      "when": "2026-12-27T12:53:53Z"
+      "when": "2026-12-29T14:46:41Z"
     },
     "instagram": {
       "status": "skipped",
-      "when": "2026-12-27T12:53:54Z"
+      "when": "2026-12-29T14:46:38Z"
     }
   }
 }
